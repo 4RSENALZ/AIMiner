@@ -1,4 +1,3 @@
-# Generated model outputs and visualizations are not source languages.
-src/knowledge_graph_vis.html linguist-generated
-src/knowledge_graph.json linguist-generated
-src/final_mineral_prediction_v3.txt linguist-generated
+# Keep GitHub language statistics focused on the Python source code.
+* linguist-vendored
+*.py -linguist-vendored
