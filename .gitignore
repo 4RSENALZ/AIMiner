@@ -1,0 +1,12 @@
+QwenQwen2.5-VL-72B-Instruct/
+transformers-main/
+大模型找矿ppt.pptx
+大模型找矿报告.docx
+
+# Local Python and IDE artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
